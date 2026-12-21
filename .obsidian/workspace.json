@@ -6,7 +6,6 @@
       {
         "id": "789d0349f0444f5c",
         "type": "tabs",
-        "dimension": 19.305019305019304,
         "children": [
           {
             "id": "c28692e3c8f78c1d",
@@ -25,71 +24,49 @@
             }
           },
           {
-            "id": "59906995ad70f3ab",
+            "id": "81f6687a0322d2ad",
             "type": "leaf",
+            "pinned": true,
             "state": {
               "type": "markdown",
               "state": {
-                "file": "AAA学习日常/周计划/疑问库.md",
+                "file": "Learning_article/实验/AAA思路梳理 v2.md",
                 "mode": "source",
                 "source": false
               },
+              "pinned": true,
               "icon": "lucide-file",
-              "title": "疑问库"
+              "title": "AAA思路梳理 v2"
             }
           },
           {
-            "id": "88deda703186b35d",
+            "id": "16b7e37b5d7e39e4",
             "type": "leaf",
+            "pinned": true,
             "state": {
-              "type": "markdown",
-              "state": {
-                "file": "ALearning_人工智能/理论课程/course/Machine_Learning/unsupervised_learning_recommenders_reinforcement_learning/公式符号/英文.md",
-                "mode": "source",
-                "source": false
-              },
+              "type": "empty",
+              "state": {},
+              "pinned": true,
               "icon": "lucide-file",
-              "title": "英文"
+              "title": "新标签页"
             }
-          }
-        ],
-        "currentTab": 2
-      },
-      {
-        "id": "3c4307a21854aae0",
-        "type": "tabs",
-        "dimension": 80.6949806949807,
-        "children": [
+          },
           {
-            "id": "a5b9599783f7b685",
+            "id": "26fe7f94f5189ec8",
             "type": "leaf",
             "state": {
               "type": "markdown",
               "state": {
-                "file": "ALearning_人工智能/理论课程/course/Machine_Learning/advanced_learning_algorithms/week3/note/01.md",
+                "file": "ALearning_人工智能/理论课程/course/Machine_Learning/unsupervised_learning_recommenders_reinforcement_learning/week2/note/01.md",
                 "mode": "source",
                 "source": false
               },
               "icon": "lucide-file",
               "title": "01"
             }
-          },
-          {
-            "id": "bf5f5a7ab3a7f94b",
-            "type": "leaf",
-            "state": {
-              "type": "markdown",
-              "state": {
-                "file": "ALearning_人工智能/理论课程/course/Machine_Learning/advanced_learning_algorithms/week3/上机/c2w3_lab_01_model_evaluation_and_selection.md",
-                "mode": "source",
-                "source": false
-              },
-              "icon": "lucide-file",
-              "title": "c2w3_lab_01_model_evaluation_and_selection"
-            }
           }
         ],
-        "currentTab": 1
+        "currentTab": 3
       }
     ],
     "direction": "vertical"
@@ -123,7 +100,7 @@
             "state": {
               "type": "search",
               "state": {
-                "query": "tag:#maximum_depth",
+                "query": "tag:#S0",
                 "matchingCase": false,
                 "explainSearch": false,
                 "collapseAll": false,
@@ -148,8 +125,7 @@
       }
     ],
     "direction": "horizontal",
-    "width": 346.3000183105469,
-    "collapsed": true
+    "width": 343.1000061035156
   },
   "right": {
     "id": "cf01fc0e5952b77d",
@@ -213,7 +189,7 @@
             "state": {
               "type": "outline",
               "state": {
-                "file": "AAA学习日常/周计划/草稿.md",
+                "file": "ALearning_人工智能/理论课程/course/Machine_Learning/unsupervised_learning_recommenders_reinforcement_learning/week2/note/01.md",
                 "followCursor": false,
                 "showSearch": false,
                 "searchQuery": ""
@@ -238,97 +214,57 @@
       "canvas:新建白板": false,
       "daily-notes:打开/创建今天的日记": false,
       "templates:插入模板": false,
-      "command-palette:打开命令面板": false,
-      "oz-clear-unused-images:Clear Unused Images": false
+      "command-palette:打开命令面板": false
     }
   },
-  "floating": {
-    "id": "089edcb0b846e984",
-    "type": "floating",
-    "children": [
-      {
-        "id": "324398f1a28de8dc",
-        "type": "window",
-        "children": [
-          {
-            "id": "84654f38b84a5f43",
-            "type": "tabs",
-            "children": [
-              {
-                "id": "743d5fa9b5e2b5fb",
-                "type": "leaf",
-                "state": {
-                  "type": "markdown",
-                  "state": {
-                    "file": "AAA学习日常/周计划/草稿.md",
-                    "mode": "source",
-                    "source": false
-                  },
-                  "icon": "lucide-file",
-                  "title": "草稿"
-                }
-              }
-            ]
-          }
-        ],
-        "direction": "vertical",
-        "x": 952,
-        "y": 0,
-        "width": 585,
-        "height": 827,
-        "maximize": false,
-        "zoom": 0
-      }
-    ]
-  },
-  "active": "bf5f5a7ab3a7f94b",
+  "active": "26fe7f94f5189ec8",
   "lastOpenFiles": [
-    "AAA学习日常/周计划/草稿.md",
-    "ALearning_人工智能/理论课程/course/Machine_Learning/advanced_learning_algorithms/week3/上机/c2w3_lab_01_model_evaluation_and_selection.md",
-    "ALearning_人工智能/理论课程/course/Machine_Learning/advanced_learning_algorithms/week3/note/01.md",
-    "ALearning_人工智能/理论课程/course/Machine_Learning/advanced_learning_algorithms/week3/上机/c2_w3_assignment.md",
-    "ALearning_人工智能/理论课程/course/Machine_Learning/unsupervised_learning_recommenders_reinforcement_learning/week1/note/01.md",
-    "ALearning_人工智能/理论课程/course/Machine_Learning/advanced_learning_algorithms/week4/note/01.md",
-    "ALearning_人工智能/理论课程/course/Machine_Learning/advanced_learning_algorithms/week4/note/src/01-1794347985683.webp",
-    "ALearning_人工智能/理论课程/course/Machine_Learning/advanced_learning_algorithms/week4/note/src/01-1794347887757.webp",
-    "ALearning_人工智能/理论课程/course/Machine_Learning/advanced_learning_algorithms/week4/note/src/01-1794347786635.webp",
-    "ALearning_人工智能/理论课程/course/Machine_Learning/advanced_learning_algorithms/week4/note/src/01-1794347735024.webp",
-    "ALearning_人工智能/理论课程/course/Machine_Learning/advanced_learning_algorithms/week4/note/src/01-1794347685495.webp",
-    "ALearning_人工智能/理论课程/course/Machine_Learning/advanced_learning_algorithms/week4/note/src/01-1794347612709.webp",
-    "ALearning_人工智能/理论课程/问题合集/随机森林构建选k个特征.md",
-    "ALearning_人工智能/理论课程/course/Machine_Learning/advanced_learning_algorithms/week4/note/src/01-1794342972949.webp",
-    "ALearning_人工智能/理论课程/course/Machine_Learning/advanced_learning_algorithms/week4/note/src/01-1794342860351.webp",
-    "ALearning_人工智能/理论课程/course/Machine_Learning/advanced_learning_algorithms/week4/note/src/01-1794338928054.webp",
-    "ALearning_人工智能/理论课程/course/Machine_Learning/advanced_learning_algorithms/week4/note/src/01-1794338880567.webp",
-    "ALearning_人工智能/理论课程/course/Machine_Learning/advanced_learning_algorithms/week3/上机/c2w3_lab_02_diagnosing_bias_and_variance.md",
-    "ALearning_人工智能/理论课程/course/Machine_Learning/advanced_learning_algorithms/week4/上机/c2_w4_decision_tree_with_markdown.md",
-    "ALearning_人工智能/理论课程/course/Machine_Learning/advanced_learning_algorithms/week4/上机/c2_w4_lab_01_decision_trees.md",
-    "ALearning_人工智能/理论课程/course/Machine_Learning/advanced_learning_algorithms/week4/上机/c2_w4_lab_02_tree_ensemble.md",
-    "ALearning_人工智能/理论课程/问题合集/加权平均熵.md",
-    "ALearning_人工智能/理论课程/course/Machine_Learning/unsupervised_learning_recommenders_reinforcement_learning/公式符号/英文.md",
+    "ALearning_人工智能/理论课程/未来可以看的教程.md",
+    "未命名 2.md",
+    "README.md",
+    "README.en.md",
+    "Learning_article/实验/实验自己总结版.md",
+    "文献综述草稿 1 1.md",
+    "文献综述草稿 1.md",
+    "文献综述草稿.md",
+    "未命名 6.md",
+    "Learning_article/开题报告/开题初步辅导.md",
+    "未命名 4.md",
+    "宏键设置.md",
+    "未命名 1.md",
     "未命名.md",
-    "ALearning_人工智能/理论课程/course/Machine_Learning/advanced_learning_algorithms/week4/note/src",
-    "ALearning_人工智能/理论课程/问题合集/调和平均数.md",
-    "ALearning_人工智能/理论课程/course/Machine_Learning/supervised_machine_learning_regression_and_classification/week3/note/01.md",
-    "ALearning_人工智能/Python/tool/111.py",
-    "ALearning_人工智能/Python/tool",
-    "ALearning_人工智能/理论课程/course/Mathematics_for_Machine_Learning_and_Data_Science/probability_and_statisticss/week4/note/02.md",
+    "另外的想法.md",
+    "草稿3.md",
+    "草稿2.md",
     "02-1792925111278.webp.md",
-    "ALearning_人工智能/理论课程/course/Mathematics_for_Machine_Learning_and_Data_Science/probability_and_statisticss/week4/note/01.md",
-    "ALearning_人工智能/理论课程/course/Mathematics_for_Machine_Learning_and_Data_Science/probability_and_statisticss/week3/note/02.md",
-    "ALearning_人工智能/理论课程/course/Mathematics_for_Machine_Learning_and_Data_Science/probability_and_statisticss/week3/note/01.md",
-    "ALearning_人工智能/理论课程/course/Machine_Learning/advanced_learning_algorithms/week1/上机/c2_w1_assignment.md",
-    "ALearning_人工智能/理论课程/course/Machine_Learning/advanced_learning_algorithms/week2/note/01.md",
-    "ALearning_人工智能/理论课程/course/Machine_Learning/advanced_learning_algorithms/week1/note/01.md",
-    "AAA学习日常/周计划/疑问库.md",
-    "ALearning_人工智能/理论课程/course/Machine_Learning/advanced_learning_algorithms/week3/note/src",
-    "ALearning_人工智能/理论课程/course/Machine_Learning/advanced_learning_algorithms/week2/上机/c2_w2_assignment.md",
-    "ALearning_人工智能/理论课程/course/Machine_Learning/advanced_learning_algorithms/week2/上机/src",
-    "ALearning_人工智能/理论课程/course/Machine_Learning/advanced_learning_algorithms/week1/上机/src",
-    "ALearning_人工智能/理论课程/course/Machine_Learning/advanced_learning_algorithms/week2/note/src",
-    "ALearning_人工智能/理论课程/course/Machine_Learning/advanced_learning_algorithms/week1/note/src",
-    "ALearning_人工智能/理论课程/course/Machine_Learning/supervised_machine_learning_regression_and_classification/week3/上机/src",
-    "ALearning_人工智能/理论课程/course/Machine_Learning/supervised_machine_learning_regression_and_classification/week3/note/src",
+    "2026风速预测文献整理总表.md",
+    "AAA学习日常/周计划/任务.md",
+    "Learn_C++/补充的零散笔记/值类别.md",
+    "Learn_C++/补充的零散笔记/位运算.md",
+    "Learn_C++/补充的零散笔记/函数指针.md",
+    "Learn_C++/补充的零散笔记/触发移动构造,移动赋值的时机.md",
+    "Learning_article/未命名.md",
+    "YAN_assignment/模式识别/第八章.md",
+    "Learning_article/相关学习/文献/src/未命名 2-1795038793451.webp",
+    "Learning_article/相关学习/初次学习",
+    "Learning_article/相关学习/文献",
+    "Learning_article/相关学习",
+    "Learning_article/开题报告/src/BBB演讲稿 2-1796896627003.webp",
+    "Learning_article/开题报告/src/BBB演讲稿 2-1796896726870.webp",
+    "Learning_article/开题报告/src/BBB演讲稿 2-1796897568822.webp",
+    "Learning_article/开题报告/src",
+    "Learning_article/开题报告/~$第5章_研究进展_精简统一版.pptx",
+    "Learning_article/开题报告/第5章_研究进展_精简统一版.pptx",
+    "Learning_article/开题报告/~$第5章_研究进展_试做版.pptx",
+    "Learning_article/开题报告/第5章_研究进展_试做版.pptx",
+    "Learning_article/开题报告/未命名",
+    "Learning_article/开题报告/文献库~D8290.tmp",
+    "Learning_article/实验/src/干了什么白话详细版-1796326990268.webp",
+    "Learning_article/实验/src/干了什么白话详细版-1796326982210.webp",
+    "Learning_article/实验/src/干了什么白话详细版-1796326970935.webp",
+    "Learning_article/实验/src/干了什么白话详细版-1796325840699.webp",
+    "Learning_article/实验/src/干了什么白话详细版-1796325800805.webp",
+    "Learning_article/实验/src/干了什么白话详细版-1796324941675.webp",
     "未命名.canvas",
     "ALearning_人工智能/未命名.canvas"
   ]
