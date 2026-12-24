@@ -24,45 +24,45 @@
             }
           },
           {
-            "id": "81f6687a0322d2ad",
-            "type": "leaf",
-            "pinned": true,
-            "state": {
-              "type": "markdown",
-              "state": {
-                "file": "Learning_article/实验/AAA思路梳理 v2.md",
-                "mode": "source",
-                "source": false
-              },
-              "pinned": true,
-              "icon": "lucide-file",
-              "title": "AAA思路梳理 v2"
-            }
-          },
-          {
-            "id": "16b7e37b5d7e39e4",
-            "type": "leaf",
-            "pinned": true,
-            "state": {
-              "type": "empty",
-              "state": {},
-              "pinned": true,
-              "icon": "lucide-file",
-              "title": "新标签页"
-            }
-          },
-          {
-            "id": "26fe7f94f5189ec8",
+            "id": "db0cae5f8bc92e72",
             "type": "leaf",
             "state": {
               "type": "markdown",
               "state": {
-                "file": "ALearning_人工智能/理论课程/course/Machine_Learning/unsupervised_learning_recommenders_reinforcement_learning/week2/note/01.md",
+                "file": "备份工作/01-旧电脑搬运记录（编码端）.md",
                 "mode": "source",
                 "source": false
               },
               "icon": "lucide-file",
-              "title": "01"
+              "title": "01-旧电脑搬运记录（编码端）"
+            }
+          },
+          {
+            "id": "9a6ba450c3cedbfa",
+            "type": "leaf",
+            "state": {
+              "type": "markdown",
+              "state": {
+                "file": "备份工作/语言环境搭建/C与CPP环境搭建指南.md",
+                "mode": "source",
+                "source": false
+              },
+              "icon": "lucide-file",
+              "title": "C与CPP环境搭建指南"
+            }
+          },
+          {
+            "id": "0d601a52ff2fafff",
+            "type": "leaf",
+            "state": {
+              "type": "markdown",
+              "state": {
+                "file": "备份工作/03-新电脑装机打钩清单.md",
+                "mode": "source",
+                "source": false
+              },
+              "icon": "lucide-file",
+              "title": "03-新电脑装机打钩清单"
             }
           }
         ],
@@ -208,6 +208,7 @@
   },
   "left-ribbon": {
     "hiddenItems": {
+      "oz-clear-unused-images:Clear Unused Images": false,
       "bases:新建数据库": false,
       "switcher:打开快速切换": false,
       "graph:查看关系图谱": false,
@@ -217,54 +218,54 @@
       "command-palette:打开命令面板": false
     }
   },
-  "active": "26fe7f94f5189ec8",
+  "active": "0d601a52ff2fafff",
   "lastOpenFiles": [
-    "ALearning_人工智能/理论课程/未来可以看的教程.md",
-    "未命名 2.md",
-    "README.md",
-    "README.en.md",
-    "Learning_article/实验/实验自己总结版.md",
-    "文献综述草稿 1 1.md",
-    "文献综述草稿 1.md",
-    "文献综述草稿.md",
-    "未命名 6.md",
-    "Learning_article/开题报告/开题初步辅导.md",
-    "未命名 4.md",
-    "宏键设置.md",
-    "未命名 1.md",
-    "未命名.md",
-    "另外的想法.md",
-    "草稿3.md",
-    "草稿2.md",
+    "备份工作/02-新电脑还原指南（解码端）.md",
+    "备份工作/03-新电脑装机打钩清单.md",
+    "备份工作/C盘与D盘备份确认清单.md",
+    "备份工作/M5-软件与系统配置备份清单.md",
+    "备份工作/未命名 1.md",
+    "备份工作/未命名.md",
+    "备份工作/IDE与浏览器指南/M5-IDE-3-VisualStudio2022配置与迁移指南.md",
+    "备份工作/IDE与浏览器指南/M5-WEB-浏览器配置与迁移指南.md",
+    "备份工作/IDE与浏览器指南/M5-IDE-4-Obsidian与Notepad++迁移指南.md",
+    "备份工作/IDE与浏览器指南/M5-IDE-2-JetBrains配置与迁移指南.md",
+    "备份工作/IDE与浏览器指南/M5-IDE-1-VSCode配置与迁移指南.md",
+    "备份工作/IDE与浏览器指南",
+    "备份工作/其他环境/M4-AI工具还原指南.md",
+    "备份工作/其他环境",
+    "备份工作/M4-AI工具备份清单.md",
+    "备份工作/语言环境搭建/Python与Conda环境搭建指南.md",
+    "备份工作/M3-开发环境备份清单.md",
+    "备份工作/语言环境搭建/Node与前端环境搭建指南.md",
+    "备份工作/语言环境搭建/MySQL与Navicat环境搭建指南.md",
+    "备份工作/语言环境搭建/虚拟机与Linux环境搭建指南.md",
+    "备份工作/语言环境搭建/Git与SSH环境搭建指南.md",
+    "备份工作/01-旧电脑搬运记录（编码端）.md",
+    "备份工作/语言环境搭建/C与CPP环境搭建指南.md",
+    "备份工作/语言环境搭建/Java环境搭建指南.md",
+    "备份工作/语言环境搭建",
     "02-1792925111278.webp.md",
-    "2026风速预测文献整理总表.md",
-    "AAA学习日常/周计划/任务.md",
-    "Learn_C++/补充的零散笔记/值类别.md",
-    "Learn_C++/补充的零散笔记/位运算.md",
-    "Learn_C++/补充的零散笔记/函数指针.md",
-    "Learn_C++/补充的零散笔记/触发移动构造,移动赋值的时机.md",
-    "Learning_article/未命名.md",
-    "YAN_assignment/模式识别/第八章.md",
-    "Learning_article/相关学习/文献/src/未命名 2-1795038793451.webp",
+    "备份工作",
+    "src/未命名-1795040757966.webp",
+    "src/未命名-1795042120330.webp",
+    "src/未命名-1795042128043.webp",
+    "src/未命名-1795042134815.webp",
+    "Learning_article/相关学习/风速预测理论理解ai版/基础通用/算法解释(白话版/LightGBM补充.md",
+    "Learning_article/相关学习/风速预测理论理解ai版/基础通用/算法解释(白话版/LightGBM.md",
+    "Learning_article/相关学习/风速预测理论理解ai版/基础通用/算法解释(白话版/TCN.md",
+    "src/未命名-1795034138935.webp",
+    "src/未命名-1795034125515.webp",
+    "src/未命名-1795033357953.webp",
+    "src/未命名-1795032916857.webp",
+    "src/未命名-1795032866021.webp",
+    "src/未命名-1795031890188.webp",
+    "Learning_article/开题报告/src",
     "Learning_article/相关学习/初次学习",
     "Learning_article/相关学习/文献",
     "Learning_article/相关学习",
-    "Learning_article/开题报告/src/BBB演讲稿 2-1796896627003.webp",
-    "Learning_article/开题报告/src/BBB演讲稿 2-1796896726870.webp",
-    "Learning_article/开题报告/src/BBB演讲稿 2-1796897568822.webp",
     "Learning_article/开题报告/src",
     "Learning_article/开题报告/~$第5章_研究进展_精简统一版.pptx",
-    "Learning_article/开题报告/第5章_研究进展_精简统一版.pptx",
-    "Learning_article/开题报告/~$第5章_研究进展_试做版.pptx",
-    "Learning_article/开题报告/第5章_研究进展_试做版.pptx",
-    "Learning_article/开题报告/未命名",
-    "Learning_article/开题报告/文献库~D8290.tmp",
-    "Learning_article/实验/src/干了什么白话详细版-1796326990268.webp",
-    "Learning_article/实验/src/干了什么白话详细版-1796326982210.webp",
-    "Learning_article/实验/src/干了什么白话详细版-1796326970935.webp",
-    "Learning_article/实验/src/干了什么白话详细版-1796325840699.webp",
-    "Learning_article/实验/src/干了什么白话详细版-1796325800805.webp",
-    "Learning_article/实验/src/干了什么白话详细版-1796324941675.webp",
     "未命名.canvas",
     "ALearning_人工智能/未命名.canvas"
   ]
